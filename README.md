@@ -1,9 +1,6 @@
 ﻿# Recon Tool - Custom Reconnaissance Framework
 
-**ITSOLERA Cyber Department**
-*Summer Internship Task - Offensive Security*
 
-A lightweight, modular reconnaissance tool for automated information gathering during penetration testing engagements.
 
 ---
 
@@ -197,29 +194,8 @@ recon-tool/
 - Sublist3r: https://github.com/aboul3la/Sublist3r
 - nmap Documentation: https://nmap.org/book/
 
----
-
-## Contributors
-
-**ITSOLERA Cyber Department**
-- Muhammad Ahsan Ayaz - Cyber Team Lead
 
 ---
+Disclaimer
+AMNA SHABIR 
 
-## Deadline
-
-**Submission Date**: June 13, 2025
-
----
-
-## License
-
-MIT License
-
----
-
-## Acknowledgments
-
-Built as part of ITSOLERA's Summer Internship Program for Offensive Security.
-
-**Happy Hacking!**
